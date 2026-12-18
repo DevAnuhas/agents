@@ -1,0 +1,6 @@
+interface:
+  display_name: "Start Project"
+  short_description: "Start, align and maintain repos to one agent-ready standard"
+  default_prompt: "Use $start-project to set up this repository to the standard."
+policy:
+  allow_implicit_invocation: true

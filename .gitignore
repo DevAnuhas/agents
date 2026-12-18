@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+
+# Skills are private by default. Third-party skills come back from .skill-lock.json
+# via install.sh; only skills listed below are published.
+skills/*
+!skills/start-project/
+!skills/review-deep/
+!skills/ux-psychology-audit/
+!skills/landing-page-copywriting/
+!skills/product-name/

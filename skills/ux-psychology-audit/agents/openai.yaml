@@ -1,0 +1,8 @@
+---
+interface:
+  display_name: UX Psychology Audit
+  short_description: Audit cognitive friction in product flows
+  default_prompt: Use $ux-psychology-audit to review this flow for cognitive friction,
+    ethical risks, and testable improvements.
+policy:
+  allow_implicit_invocation: false
