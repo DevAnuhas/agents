@@ -42,5 +42,5 @@ I'm Anuhas, a product engineer in Colombo. Give me times in Colombo time (UTC+5:
 
 ## Tools
 
-- Library and API docs: context7. Web lookups: Exa. Cited multi-source reports: `deep-research`.
+- Library and API docs: context7. Web lookups: Exa. When two skills cover the same job, use Anthropic's own.
 - Starting a repo, aligning one, or changing its agent docs: `start-project`.
