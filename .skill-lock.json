@@ -426,15 +426,6 @@
       "sourceUrl": "https://github.com/anthropics/knowledge-work-plugins.git",
       "updatedAt": "2026-12-18T11:06:12.878Z"
     },
-    "migrate-to-shoehorn": {
-      "installedAt": "2026-07-29T07:48:07.113Z",
-      "skillFolderHash": "0aea91a3599a4bf7aeec17e3262d4cbcfcbeec23",
-      "skillPath": "skills/misc/migrate-to-shoehorn/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-07-29T07:48:07.113Z"
-    },
     "obsidian-vault": {
       "installedAt": "2026-07-29T07:48:07.114Z",
       "skillFolderHash": "5fdd257588fefa400e8a0d505aac555a0b52311a",
