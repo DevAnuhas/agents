@@ -7,10 +7,10 @@ My global setup for coding agents (Claude Code and Codex): the instructions ever
 | Path | What it is |
 | --- | --- |
 | `AGENTS.md` | Global instructions. Codex reads it through `~/.codex/AGENTS.md` (a link); Claude Code through `~/.claude/CLAUDE.md` (an `@` import) |
-| `skills/` | Skills I wrote. Third-party skills install into the same folder but aren't committed |
-| `.skill-lock.json` | Where each third-party skill comes from, kept by the [`skills` CLI](https://github.com/vercel-labs/skills). `install.sh` restores them from it |
+| `skills/` | Every skill I use: mine, plus third-party ones copied unchanged (credited in [THIRD_PARTY.md](THIRD_PARTY.md)) |
+| `.skill-lock.json` | Where each third-party skill comes from, kept by the [`skills` CLI](https://github.com/vercel-labs/skills), so they can be updated |
 | `claude/plugins.txt` | Claude Code plugins to install on a new machine |
-| `install.sh` | Restores third-party skills, links everything into Claude Code and Codex, turns off AI attribution. Safe to re-run; anything it replaces goes to `~/.agents-backups/` |
+| `install.sh` | Links every skill into Claude Code and Codex, sets the global instructions, turns off AI attribution. Safe to re-run; anything it replaces goes to `~/.agents-backups/` |
 
 ### My skills
 
@@ -31,18 +31,18 @@ git clone https://github.com/DevAnuhas/agents.git ~/.agents
 
 Then open Claude Code and run `/context`: `AGENTS.md` should be listed under memory files.
 
-Borrowing it? Fork it, rewrite `AGENTS.md` for yourself (it's written about me), and trim `.skill-lock.json` and `claude/plugins.txt` to what you want.
+Borrowing it? Fork it, rewrite `AGENTS.md` for yourself (it's written about me), and delete the skills and plugins you don't want from `skills/` and `claude/plugins.txt`.
 
 ## Day to day
 
 - **Edit a skill or the global rules:** edit in `~/.agents`, commit, push. Links mean every agent sees the change at once.
-- **Add a third-party skill:** `npx skills add <owner/repo> -g`, run `./install.sh`, commit the updated `.skill-lock.json`.
-- **Update third-party skills:** `npx skills update -g`, commit the lock file.
-- **Write a skill of your own:** create `skills/<name>/SKILL.md`, add `!skills/<name>/` to `.gitignore`, run `./install.sh`, commit.
-- **Remove a skill:** `npx skills remove <name> -g` (or delete your own folder and its `.gitignore` line), run `./install.sh` to clear the dead link, commit.
+- **Add a third-party skill:** `npx skills add <owner/repo> -g`, run `./install.sh`, add it to `THIRD_PARTY.md`, commit.
+- **Update third-party skills:** `npx skills update -g`, commit.
+- **Write a skill of your own:** create `skills/<name>/SKILL.md`, run `./install.sh`, commit.
+- **Remove a skill:** `npx skills remove <name> -g` (or delete your own folder), run `./install.sh` to clear the dead link, commit.
 
-Skills are ignored by default, so a third-party skill can't be committed by accident. Only folders listed in `.gitignore` with `!` are published.
+Want a skill to stay on one machine only? List it in `.gitignore`.
 
 ## License
 
-MIT for everything in this repo. Third-party skills are installed from their own repositories under their own licenses.
+MIT for my files. Third-party skills keep their authors' licenses (MIT or Apache-2.0), listed in [THIRD_PARTY.md](THIRD_PARTY.md).
